@@ -1,1 +1,2 @@
 # cacade6g_reproducibility_package
+python3 cacade6g_algorithm.py
